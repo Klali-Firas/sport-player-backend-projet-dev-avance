@@ -8,4 +8,6 @@ public interface TeamRepository {
     Team save(Team team);
     Optional<Team> findById(Long id);
     List<Team> findAll();
+    long count();
+    boolean existsBySportCategoryId(Long sportCategoryId);
 }

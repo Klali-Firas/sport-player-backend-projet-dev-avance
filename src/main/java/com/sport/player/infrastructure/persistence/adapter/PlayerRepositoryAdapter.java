@@ -39,6 +39,11 @@ public class PlayerRepositoryAdapter implements PlayerRepository {
     }
 
     @Override
+    public long count() {
+        return jpaRepository.count();
+    }
+
+    @Override
     public void deleteById(Long id) {
         jpaRepository.deleteById(id);
     }

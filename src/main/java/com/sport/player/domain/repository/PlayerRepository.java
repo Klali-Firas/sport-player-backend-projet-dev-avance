@@ -8,5 +8,6 @@ public interface PlayerRepository {
     Player save(Player player);
     Optional<Player> findById(Long id);
     List<Player> findAll();
+    long count();
     void deleteById(Long id);
 }

@@ -34,6 +34,16 @@ public class TeamRepositoryAdapter implements TeamRepository {
         return jpaRepository.findAll().stream().map(this::mapToDomain).toList();
     }
 
+    @Override
+    public long count() {
+        return jpaRepository.count();
+    }
+
+    @Override
+    public boolean existsBySportCategoryId(Long sportCategoryId) {
+        return jpaRepository.existsBySportCategoryId(sportCategoryId);
+    }
+
     private TeamJpaEntity mapToEntity(Team team) {
         TeamJpaEntity entity = new TeamJpaEntity();
         entity.setId(team.getId());
